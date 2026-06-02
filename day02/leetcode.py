@@ -1,11 +1,6 @@
-class Solution(object):
-    def Duplicate(self,arr):
-        empty = set()
-        for i in arr:
-            if i in empty:
-                return True
-            empty.add(i)
-        return False
+s = "A man, a plan, a canal: Panama"
+# class palandram(object):
+#     def palindrome(self,s):
         
-            
-        
+
+print(s)
